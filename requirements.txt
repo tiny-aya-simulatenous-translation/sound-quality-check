@@ -1,0 +1,16 @@
+torch>=2.2
+torchaudio>=2.2
+librosa>=0.10
+soundfile>=0.13
+jiwer>=3.0
+zeyrek>=0.1
+google-genai>=1.0
+datasets>=3.0,<4.0
+pandas>=2.2
+numpy>=1.26
+pyarrow>=15.0
+tqdm>=4.66
+nltk>=3.8
+huggingface-hub>=0.20
+speechmos>=0.0.1
+onnxruntime>=1.16
